@@ -92,7 +92,6 @@ export class ApprovalRequestService extends NestedStack {
     ], true);
   }
 
-  /** No wildcard task path on production session credentials. */
   /**
    * Deploy after the parent API's regional API Gateway logging account, which this
    * API reuses instead of creating its own (it is one per Region).

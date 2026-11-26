@@ -1214,9 +1214,7 @@ async function finalizeTaskOutcome(taskId: string, pollState: PollState, task: T
 
   // If still RUNNING / FINALIZING / AWAITING_APPROVAL after the poll window
   // closes, terminate through an allowed transition: AWAITING_APPROVAL permits
-  // FAILED, not TIMED_OUT. The previous TIMED_OUT attempt for an approval wait
-  // was rejected by VALID_TRANSITIONS, left the task active, and still freed
-  // its seat.
+  // FAILED, not TIMED_OUT.
   if (
     currentStatus === TaskStatus.RUNNING
     || currentStatus === TaskStatus.FINALIZING
